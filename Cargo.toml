@@ -20,7 +20,7 @@ human-panic = "2.0.0"
 image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
 opaline = { version = "0.4.2", default-features = false, features = ["builtin-themes", "ratatui"] }
 ratatui = "0.30.0"
-ratatui-image = { version = "11.1.0", default-features = false, features = ["crossterm"] }
+ratatui-image = { version = "12.0.0", default-features = false, features = ["crossterm"] }
 reqwest = { version = "0.13.5", default-features = false, features = ["rustls"] }
 rustls = { version = "0.23.45", default-features = false, features = ["aws_lc_rs", "std"] }
 serde = { version = "1.0.229", features = ["derive"] }
