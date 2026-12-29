@@ -20,7 +20,7 @@ pkgdesc="A simple TUI for controlling local Sonos speakers"
 url="https://github.com/$repo"
 license=('MIT')
 arch=('x86_64' 'aarch64')
-depends=('gcc-libs' 'glibc')
+depends=('glibc' 'libgcc')
 makedepends=('cargo')
 # The release profile already strips the binary, so the debug package would be empty.
 options=('!lto' '!debug')
